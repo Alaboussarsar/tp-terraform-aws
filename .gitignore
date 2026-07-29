@@ -1,0 +1,22 @@
+# --- Etat Terraform (peut contenir des donnees sensibles : NE PAS committer) ---
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# --- Repertoire de travail et cache providers ---
+.terraform/
+.terraform.tfstate.lock.info
+
+# --- Variables locales (contiennent ton IP / nom de cle) ---
+terraform.tfvars
+*.auto.tfvars
+
+# --- Cles privees : NE JAMAIS committer ---
+*.pem
+*.ppk
+
+# --- Divers ---
+override.tf
+override.tf.json
+*_override.tf
